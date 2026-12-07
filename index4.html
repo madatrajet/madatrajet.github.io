@@ -176,7 +176,7 @@ if(resultats.length === 0){
 
   div.innerHTML = `
   <div class="card">
-    <h3>Aucun trajet 😭</h3>
+    <h3>Aucun trajet </h3>
 
     <p>
       Aucun résultat trouvé pour cette destination.
@@ -194,22 +194,22 @@ else{
     div.innerHTML += `
     <div class="card">
 
-      <h3>🚍 ${bus.coop}</h3>
+      <h3>${bus.coop}</h3>
 
       <p>
-        📍 ${bus.depart} → ${bus.arrivee}
+         ${bus.depart} → ${bus.arrivee}
       </p>
 
       <p>
-        🏢 ${bus.gare || "Gare inconnue"}
+         ${bus.gare || "Gare inconnue"}
       </p>
 
       <p>
-        💰 ${bus.prix || "Non défini"}
+         ${bus.prix || "Non défini"}
       </p>
 
       <p>
-        ⏰ ${bus.heureDepart || "Non défini"}
+         ${bus.heureDepart || "Non défini"}
       </p>
 
       <p>
@@ -218,7 +218,7 @@ else{
           ?
           bus.numero.map(n => `
             <a href="tel:${n.replace(/ /g,'')}">
-              📞 ${n}
+               ${n}
             </a>
           `).join("<br>")
           :
